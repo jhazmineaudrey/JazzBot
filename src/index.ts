@@ -1,17 +1,7 @@
 import { App } from "@slack/bolt"
 import { config } from "dotenv";
 
-const envResult = config();
-
-console.log("ENV DIAGNOSTICS:", {
-    cwd: process.cwd(),
-    dotenvError: envResult.error?.message,
-    parsedKeys: Object.keys(envResult.parsed ?? {}),
-    botToken: !!process.env.SLACK_BOT_TOKEN,
-    signingSecret: !!process.env.SLACK_SIGNING_SECRET,
-    channelID: !!process.env.CHANNEL_ID,
-    slackID: !!process.env.SLACK_ID
-});
+config();
 
 const app = new App({
     token: process.env.SLACK_BOT_TOKEN!,
