@@ -19,6 +19,15 @@ A simple Slack bot made for the #chromalescence-labs channel on Hack Club Slack.
 2. Joining the channel activates the bot's welcome message.
 3. You can also use any of the above mentioned features.
 
+## Tech Stack & Tools
+- TypeScript
+- NodeJS
+- Github
+- Ngrok
+- VSCodium
+- Nest (from Hack Club!)
+- Slack & Slack API
+
 ## Screenshot
 <img width="1238" height="862" alt="image" src="https://github.com/user-attachments/assets/c21f0688-0488-44cd-8477-957c3ff3fa73" />
 
