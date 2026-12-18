@@ -11,13 +11,13 @@ const app = new App({
 (async () => {
     app.event('member_joined_channel', async ({ event, say, logger }) => {
         if (event.channel === process.env.CHANNEL_ID) {
-            await say(`Hi <@${event.user}>!! Welcome to Jazz' lounge :cat-heart: Feel free to grab a coffee and chill :coffee:`)
+            await say(`Hi <@${event.user}>!! Welcome to the Chromalescence Labs Channel :cat-heart: Feel free to chill here :coffee:`)
         }   else {
             logger.warn(`Channel mismatch: got ${event.channel}, expected ${process.env.CHANNEL_ID}`);
         }
     })
 
-    app.message(/welcome or welcome back/i, async ({ message, say }) => {
+    app.message(/so i have materials btw/i, async ({ message, say }) => {
         if (
             message.subtype === undefined ||
             message.subtype === 'thread_broadcast'
@@ -31,8 +31,8 @@ const app = new App({
 
         await respond(`Well since you asked :yay:
 I'm <@${process.env.SLACK_ID}> first Slack bot :] Very bare bones but I get the job done!
-Surprised you found this channel :eyes: but thanks for being interested!
-P.S. This channel may get transformed in the future for other purposes!`)
+Surprised you found this channel :eyes: but thanks for being interested in our little group!
+P.S. This channel may get transformed in the future for other purposes! Especially if we become more active with projects :yay-cat:`)
     });
 
     app.message(/q:/i, async ({ message, say }) => {
